@@ -1,0 +1,6 @@
+id,name,category,price,stock,brand,sku,active
+1,Laptop NovaBook 14,Technology,899.99,15,NovaTech,NT-LAP-001,True
+2,Mouse Inalámbrico AirClick,Accessories,24.5,120,ClickPro,CP-MOU-014,True
+3,Teclado Mecánico RGB,Accessories,79.99,45,KeyForce,KF-KEY-210,True
+4,Monitor UltraView 27,Monitors,249.99,20,VisionMax,VM-MON-027,False
+5,Base de Enfriamiento CoolPad X,Accessories,34.9,60,CoolGear,CG-COO-009,True

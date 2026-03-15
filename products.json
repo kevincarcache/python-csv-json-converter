@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop NovaBook 14",
+    "category": "Technology",
+    "price": 899.99,
+    "stock": 15,
+    "brand": "NovaTech",
+    "sku": "NT-LAP-001",
+    "active": true
+  },
+  {
+    "id": 2,
+    "name": "Mouse Inalámbrico AirClick",
+    "category": "Accessories",
+    "price": 24.5,
+    "stock": 120,
+    "brand": "ClickPro",
+    "sku": "CP-MOU-014",
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "Teclado Mecánico RGB",
+    "category": "Accessories",
+    "price": 79.99,
+    "stock": 45,
+    "brand": "KeyForce",
+    "sku": "KF-KEY-210",
+    "active": true
+  },
+  {
+    "id": 4,
+    "name": "Monitor UltraView 27",
+    "category": "Monitors",
+    "price": 249.99,
+    "stock": 20,
+    "brand": "VisionMax",
+    "sku": "VM-MON-027",
+    "active": false
+  },
+  {
+    "id": 5,
+    "name": "Base de Enfriamiento CoolPad X",
+    "category": "Accessories",
+    "price": 34.9,
+    "stock": 60,
+    "brand": "CoolGear",
+    "sku": "CG-COO-009",
+    "active": true
+  }
+]
